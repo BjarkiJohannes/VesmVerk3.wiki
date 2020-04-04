@@ -94,11 +94,12 @@ Ef in1 er HÆG og in2 er LÁG, mun mótorinn snúast á einn veg, ef á hinn bó
    }
    ```
    1. L293D er með tvo +V pinna (8 and 16), útskýrðu þá.
+L293D er með tvo + V pinna (8 og 16). Pinninn + Vmotor (8) veitir afl fyrir mótorana og + V (16) fyrir chips logic.
 
   
 1. Lestu þér til um [mismunandi tegundir mótora](https://learn.adafruit.com/adafruit-motor-selection-guide/types-of-motors) og horfðu á þessi [tvö myndbönd](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlYY6FyZ0_Y0ZmVFyAvtDO0). <br>
 Nefndu i hvaða tilfellum (komdu með dæmi) eftirfarandi mótorgerðir væru notaðar og afhverju:
-   1. Brushed DC Motor.
-   1. Brushless DC motor.
-   1. Stepper motor.
+   1. Brushed DC Motor. DC mótorar eru algengastir. Þessir mótarar nota  segull til að framleiða stator field. Þau eru venjulega notuð í rafmagns bíla, tæki og fleira.
+   1. Brushless DC motor. brushless Dc motor eru fyrst og fremst notaðir til að stjórna hreyfingum, staðsetningar- eða virkjakerfi. 
+   1. Stepper motor. stepper mótor er notaður fyrir nákvæma staðsetningu með mótor, svo sem harða diska, vélfærafræði, loftnet, sjónauka og sum leikföng.
       
